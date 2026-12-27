@@ -24,4 +24,4 @@
 | 組員 B | 貪食蛇主程式、2 種特色玩法實作、README (b) 版本管控說明 | 2～3 次 |
 | 組員 C | Code Review 紀錄（`docs/code_review.md`）、錯誤處理與優化、README (c) | 2～3 次 |
 =======
-# README.md (a) (d) 
+
