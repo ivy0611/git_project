@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 # git_project — 進階貪食蛇（Python / Pygame）
 
 ## (a) 專題簡介、使用套件與遊戲玩法
@@ -21,12 +20,8 @@
 
 | 組員 | 負責項目 | 預計 Commit 數 |
 | :--- | :--- | :--- |
-| ivy0611 | 建立公開 Repository、邀請 Collaborator、README (a)(d)、環境設定檔 | 2～3 次 |
+| 呂文愛| 建立公開 Repository、邀請 Collaborator、README (a)(d)、環境設定檔 | 2～3 次 |
 | 組員 B | 貪食蛇主程式、2 種特色玩法實作、README (b) 版本管控說明 | 2～3 次 |
 | 組員 C | Code Review 紀錄（`docs/code_review.md`）、錯誤處理與優化、README (c) | 2～3 次 |
 =======
 # README.md (a) (d) 
-
-
-
->>>>>>> Stashed changes
